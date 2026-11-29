@@ -49,14 +49,19 @@ Next verification target: Establish the current Stage 1 requirements and record 
 
 VDX-cli
 
-Milestone: M6.6
+Status: Development Postponed
 
-Item| Current evidence
+VDX-cli development has been temporarily postponed while TXP prioritizes mX MESO development.
+
+Item| Status
 M6.6 milestone| Technically accepted
 Native boot command| Implemented
-mX/XLoader boot compatibility| Not yet verified
+Further development| Postponed
+mX boot compatibility| Not yet verified
 
-Next verification target: Resolve the boot-record compatibility issue and demonstrate a successful mX boot.
+Resumption: To be determined.
+
+VDX-cli remains a TXP project. Its postponement does not mean abandonment or project failure.
 
 3. Evidence Requirements
 
