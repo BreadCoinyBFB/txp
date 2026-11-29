@@ -12,6 +12,31 @@ This directory contains the technical evidence package for TXP's mX MESO operati
 
 mX MESO is an independent x86-64 operating-system development project built around TXP's own components, including XLoader, Kernel24, XAS, XIMG, and XBuild.
 
+Engineering Projects
+
+TXP develops independent technology projects focused on operating systems, programming languages, and developer tooling.
+
+mX MESO
+
+An independent x86-64 operating-system project currently in development.
+
+- "Technical Evidence Package" (docs/more/)
+- Status: In Development
+
+A++
+
+An independent programming-language engineering project.
+
+- Status: In Development
+
+VDX-cli
+
+TXP's command-line execution and developer tooling project.
+
+- Status: In Development
+
+---
+
 The package documents the source structure and a fresh build of the MESO system image.
 
 Package Contents
