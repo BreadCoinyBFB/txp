@@ -3,93 +3,32 @@
 # The X Project (TXP)
 
 Never Stop Coding.
-Independent Technology Organization
 
-About TXP
+The X Project (TXP) is an independent technology organization focused on developing original software and exploring new possibilities in computing.
 
-The X Project (TXP) is an independent technology organization focused on software engineering, operating system development, programming language engineering, developer tools, and experimental computing.
+Our Mission
 
-TXP develops original technologies and explores computing systems through independent engineering, research, and practical experimentation.
+To engineer independent technologies through innovation, persistence, and technical development.
 
-Mission
+Our Projects
 
-To develop innovative technologies, advance software engineering, and explore new possibilities in computing through persistent, independent engineering.
+Project| Focus| Status
+mX MESO| Independent x86-64 operating system| Active Development
+A++| Programming-language engineering| Active Development
+VDX-cli| Developer tooling and execution environment| Temporarily Postponed
 
-Vision
+Our Principles
 
-To earn international recognition through original engineering, technical excellence, and meaningful contributions to the technology community.
+- Innovation — Exploring new approaches to technology.
+- Independence — Building original technologies and systems.
+- Persistence — Continuing development through challenges.
+- Engineering — Prioritizing implementation and technical integrity.
 
-Principles
+Documentation
 
-- Innovation — explore ideas and build new technical solutions.
-- Independence — develop and maintain TXP projects with clear engineering direction.
-- Persistence — approach difficult technical challenges with patience and discipline.
-- Engineering — value implementation, testing, documentation, and verifiable results.
-
-Projects
-
-TXP's current portfolio includes the following projects. All are under development; descriptions distinguish their intended focus from completed functionality.
-
-mX MESO
-
-An independent operating system engineering project. Development includes low-level system components and an evolving native software environment.
-
-Status: In development.
-
-A++
-
-An independently designed programming language project, with work toward language implementation and self-hosting capabilities.
-
-Status: In development.
-
-VDXcli
-
-A command-line and developer-tooling project intended to support TXP engineering workflows.
-
-Status: In development.
-
-EmulatorZone
-
-A compatibility and emulation project exploring ways to run software across different execution environments.
-
-Status: In development.
-
-Repository
-
-This repository contains TXP project source materials, documentation, development resources, and selected project builds.
-
-Explore the repository:
-
-- "Architecture documentation" (docs/architecture/)
-- "Development documentation" (docs/development/)
-- "Licensing documentation" (docs/licensing/)
-- "Contributing guide" (CONTRIBUTING.md)
-- "Security policy" (SECURITY.md)
-- "Changelog" (CHANGELOG.md)
-
-Project contents and implementation status may change as development progresses. Refer to the relevant project documentation and source files for current technical details.
-
-Development approach
-
-TXP values evidence-based engineering. Features should be described according to their actual implementation and testing status. Experimental work, planned capabilities, and verified functionality should not be treated as interchangeable.
-
-The project emphasizes:
-
-- Clear technical documentation
-- Incremental development and testing
-- Independent engineering and experimentation
-- Honest reporting of implementation status
-- Continuous improvement
-
-License
-
-TXP source code is publicly viewable under the terms of the "TXP License" (LICENSE). Public visibility does not mean unrestricted permission to copy, modify, redistribute, or use the software. Read the license before using any TXP materials.
-
-Connect
-
-- GitHub: https://github.com/BreadCoinyBFB/txp
-- YouTube: https://www.youtube.com/@TXPNeverStopCoding
+Explore our "engineering documentation" (docs/engineering/), "technology roadmap" (docs/ROADMAP.md), and "verification register" (docs/engineering/VERIFICATION-REGISTER.md).
 
 ---
 
-The X Project — Never Stop Coding.
+The X Project (TXP)
+Independent Technology Organization
